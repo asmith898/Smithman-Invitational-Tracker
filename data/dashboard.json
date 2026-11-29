@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-11-29T14:18:48.296934+00:00",
+  "updated": "2026-11-29T15:56:59.164039+00:00",
   "gameweek": 12,
   "players": [
     {
@@ -9,8 +9,8 @@
       "manager": "Jon Foreman",
       "team": "Smith must score",
       "rank": 1,
-      "total": 749,
-      "event_total": 42,
+      "total": 766,
+      "event_total": 59,
       "history": [
         {
           "gw": 1,
@@ -80,8 +80,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 2,
-      "total": 746,
-      "event_total": 28,
+      "total": 765,
+      "event_total": 47,
       "history": [
         {
           "gw": 1,
@@ -151,8 +151,8 @@
       "manager": "Tony Smith",
       "team": "Wirtz Team Ever",
       "rank": 3,
-      "total": 716,
-      "event_total": 35,
+      "total": 737,
+      "event_total": 56,
       "history": [
         {
           "gw": 1,
@@ -222,8 +222,8 @@
       "manager": "Alistair De Gernier",
       "team": "Olympique de Gernier",
       "rank": 4,
-      "total": 702,
-      "event_total": 11,
+      "total": 726,
+      "event_total": 35,
       "history": [
         {
           "gw": 1,
@@ -289,83 +289,12 @@
       "earned": 3.0
     },
     {
-      "id": 55035,
-      "manager": "Cohen Smith",
-      "team": "Make emile of it",
-      "rank": 5,
-      "total": 691,
-      "event_total": 18,
-      "history": [
-        {
-          "gw": 1,
-          "points": 57,
-          "total": 57
-        },
-        {
-          "gw": 2,
-          "points": 56,
-          "total": 113
-        },
-        {
-          "gw": 3,
-          "points": 51,
-          "total": 164
-        },
-        {
-          "gw": 4,
-          "points": 81,
-          "total": 245
-        },
-        {
-          "gw": 5,
-          "points": 49,
-          "total": 294
-        },
-        {
-          "gw": 6,
-          "points": 64,
-          "total": 358
-        },
-        {
-          "gw": 7,
-          "points": 78,
-          "total": 436
-        },
-        {
-          "gw": 8,
-          "points": 28,
-          "total": 464
-        },
-        {
-          "gw": 9,
-          "points": 80,
-          "total": 544
-        },
-        {
-          "gw": 10,
-          "points": 99,
-          "total": 643
-        },
-        {
-          "gw": 11,
-          "points": 30,
-          "total": 673
-        },
-        {
-          "gw": 12,
-          "points": 6,
-          "total": 679
-        }
-      ],
-      "earned": 2.25
-    },
-    {
       "id": 2595541,
       "manager": "Rich Knight",
       "team": "Red Djed Redemption",
-      "rank": 6,
-      "total": 683,
-      "event_total": 24,
+      "rank": 5,
+      "total": 711,
+      "event_total": 52,
       "history": [
         {
           "gw": 1,
@@ -431,12 +360,83 @@
       "earned": 0
     },
     {
+      "id": 55035,
+      "manager": "Cohen Smith",
+      "team": "Make emile of it",
+      "rank": 6,
+      "total": 695,
+      "event_total": 22,
+      "history": [
+        {
+          "gw": 1,
+          "points": 57,
+          "total": 57
+        },
+        {
+          "gw": 2,
+          "points": 56,
+          "total": 113
+        },
+        {
+          "gw": 3,
+          "points": 51,
+          "total": 164
+        },
+        {
+          "gw": 4,
+          "points": 81,
+          "total": 245
+        },
+        {
+          "gw": 5,
+          "points": 49,
+          "total": 294
+        },
+        {
+          "gw": 6,
+          "points": 64,
+          "total": 358
+        },
+        {
+          "gw": 7,
+          "points": 78,
+          "total": 436
+        },
+        {
+          "gw": 8,
+          "points": 28,
+          "total": 464
+        },
+        {
+          "gw": 9,
+          "points": 80,
+          "total": 544
+        },
+        {
+          "gw": 10,
+          "points": 99,
+          "total": 643
+        },
+        {
+          "gw": 11,
+          "points": 30,
+          "total": 673
+        },
+        {
+          "gw": 12,
+          "points": 6,
+          "total": 679
+        }
+      ],
+      "earned": 2.25
+    },
+    {
       "id": 1697938,
       "manager": "caellum De gernier",
       "team": "Clumutd",
       "rank": 7,
-      "total": 677,
-      "event_total": 23,
+      "total": 694,
+      "event_total": 40,
       "history": [
         {
           "gw": 1,
@@ -502,154 +502,12 @@
       "earned": 0
     },
     {
-      "id": 693855,
-      "manager": "David browne",
-      "team": "silverlakes",
-      "rank": 8,
-      "total": 649,
-      "event_total": 32,
-      "history": [
-        {
-          "gw": 1,
-          "points": 56,
-          "total": 56
-        },
-        {
-          "gw": 2,
-          "points": 84,
-          "total": 140
-        },
-        {
-          "gw": 3,
-          "points": 53,
-          "total": 189
-        },
-        {
-          "gw": 4,
-          "points": 59,
-          "total": 248
-        },
-        {
-          "gw": 5,
-          "points": 42,
-          "total": 290
-        },
-        {
-          "gw": 6,
-          "points": 78,
-          "total": 368
-        },
-        {
-          "gw": 7,
-          "points": 39,
-          "total": 407
-        },
-        {
-          "gw": 8,
-          "points": 51,
-          "total": 458
-        },
-        {
-          "gw": 9,
-          "points": 62,
-          "total": 520
-        },
-        {
-          "gw": 10,
-          "points": 66,
-          "total": 586
-        },
-        {
-          "gw": 11,
-          "points": 31,
-          "total": 617
-        },
-        {
-          "gw": 12,
-          "points": 18,
-          "total": 635
-        }
-      ],
-      "earned": 1.5
-    },
-    {
-      "id": 2716734,
-      "manager": "Alex Nicholls",
-      "team": "Baddadan Burn",
-      "rank": 9,
-      "total": 647,
-      "event_total": 23,
-      "history": [
-        {
-          "gw": 1,
-          "points": 37,
-          "total": 37
-        },
-        {
-          "gw": 2,
-          "points": 78,
-          "total": 115
-        },
-        {
-          "gw": 3,
-          "points": 53,
-          "total": 168
-        },
-        {
-          "gw": 4,
-          "points": 71,
-          "total": 235
-        },
-        {
-          "gw": 5,
-          "points": 50,
-          "total": 285
-        },
-        {
-          "gw": 6,
-          "points": 52,
-          "total": 337
-        },
-        {
-          "gw": 7,
-          "points": 61,
-          "total": 398
-        },
-        {
-          "gw": 8,
-          "points": 27,
-          "total": 425
-        },
-        {
-          "gw": 9,
-          "points": 77,
-          "total": 502
-        },
-        {
-          "gw": 10,
-          "points": 75,
-          "total": 577
-        },
-        {
-          "gw": 11,
-          "points": 47,
-          "total": 624
-        },
-        {
-          "gw": 12,
-          "points": 4,
-          "total": 628
-        }
-      ],
-      "earned": 0
-    },
-    {
       "id": 1823287,
       "manager": "Chris Smith",
       "team": "Buckaroo Saka",
-      "rank": 10,
-      "total": 646,
-      "event_total": 13,
+      "rank": 8,
+      "total": 665,
+      "event_total": 32,
       "history": [
         {
           "gw": 1,
@@ -715,83 +573,154 @@
       "earned": 3.75
     },
     {
-      "id": 4279346,
-      "manager": "Saurav V",
-      "team": "cunhabruno",
-      "rank": 11,
-      "total": 634,
-      "event_total": 19,
+      "id": 2716734,
+      "manager": "Alex Nicholls",
+      "team": "Baddadan Burn",
+      "rank": 9,
+      "total": 661,
+      "event_total": 37,
       "history": [
         {
           "gw": 1,
-          "points": 62,
-          "total": 62
+          "points": 37,
+          "total": 37
         },
         {
           "gw": 2,
-          "points": 102,
-          "total": 164
+          "points": 78,
+          "total": 115
         },
         {
           "gw": 3,
-          "points": 51,
-          "total": 207
+          "points": 53,
+          "total": 168
         },
         {
           "gw": 4,
-          "points": 81,
-          "total": 288
+          "points": 71,
+          "total": 235
         },
         {
           "gw": 5,
-          "points": 41,
-          "total": 329
+          "points": 50,
+          "total": 285
         },
         {
           "gw": 6,
-          "points": 72,
-          "total": 401
+          "points": 52,
+          "total": 337
         },
         {
           "gw": 7,
           "points": 61,
-          "total": 462
+          "total": 398
         },
         {
           "gw": 8,
-          "points": 30,
-          "total": 492
+          "points": 27,
+          "total": 425
         },
         {
           "gw": 9,
-          "points": 41,
-          "total": 533
+          "points": 77,
+          "total": 502
         },
         {
           "gw": 10,
-          "points": 64,
-          "total": 597
+          "points": 75,
+          "total": 577
         },
         {
           "gw": 11,
-          "points": 26,
-          "total": 615
+          "points": 47,
+          "total": 624
         },
         {
           "gw": 12,
-          "points": 14,
-          "total": 629
+          "points": 4,
+          "total": 628
         }
       ],
       "earned": 0
     },
     {
+      "id": 693855,
+      "manager": "David browne",
+      "team": "silverlakes",
+      "rank": 10,
+      "total": 656,
+      "event_total": 39,
+      "history": [
+        {
+          "gw": 1,
+          "points": 56,
+          "total": 56
+        },
+        {
+          "gw": 2,
+          "points": 84,
+          "total": 140
+        },
+        {
+          "gw": 3,
+          "points": 53,
+          "total": 189
+        },
+        {
+          "gw": 4,
+          "points": 59,
+          "total": 248
+        },
+        {
+          "gw": 5,
+          "points": 42,
+          "total": 290
+        },
+        {
+          "gw": 6,
+          "points": 78,
+          "total": 368
+        },
+        {
+          "gw": 7,
+          "points": 39,
+          "total": 407
+        },
+        {
+          "gw": 8,
+          "points": 51,
+          "total": 458
+        },
+        {
+          "gw": 9,
+          "points": 62,
+          "total": 520
+        },
+        {
+          "gw": 10,
+          "points": 66,
+          "total": 586
+        },
+        {
+          "gw": 11,
+          "points": 31,
+          "total": 617
+        },
+        {
+          "gw": 12,
+          "points": 18,
+          "total": 635
+        }
+      ],
+      "earned": 1.5
+    },
+    {
       "id": 2510079,
       "manager": "Luke Stonehouse",
       "team": "2nd Try FC",
-      "rank": 12,
-      "total": 618,
-      "event_total": 27,
+      "rank": 11,
+      "total": 636,
+      "event_total": 45,
       "history": [
         {
           "gw": 1,
@@ -857,12 +786,83 @@
       "earned": 0
     },
     {
+      "id": 4279346,
+      "manager": "Saurav V",
+      "team": "cunhabruno",
+      "rank": 12,
+      "total": 636,
+      "event_total": 21,
+      "history": [
+        {
+          "gw": 1,
+          "points": 62,
+          "total": 62
+        },
+        {
+          "gw": 2,
+          "points": 102,
+          "total": 164
+        },
+        {
+          "gw": 3,
+          "points": 51,
+          "total": 207
+        },
+        {
+          "gw": 4,
+          "points": 81,
+          "total": 288
+        },
+        {
+          "gw": 5,
+          "points": 41,
+          "total": 329
+        },
+        {
+          "gw": 6,
+          "points": 72,
+          "total": 401
+        },
+        {
+          "gw": 7,
+          "points": 61,
+          "total": 462
+        },
+        {
+          "gw": 8,
+          "points": 30,
+          "total": 492
+        },
+        {
+          "gw": 9,
+          "points": 41,
+          "total": 533
+        },
+        {
+          "gw": 10,
+          "points": 64,
+          "total": 597
+        },
+        {
+          "gw": 11,
+          "points": 26,
+          "total": 615
+        },
+        {
+          "gw": 12,
+          "points": 14,
+          "total": 629
+        }
+      ],
+      "earned": 0
+    },
+    {
       "id": 342827,
       "manager": "Keaton Smith",
       "team": "better red for djed",
       "rank": 13,
-      "total": 607,
-      "event_total": 14,
+      "total": 615,
+      "event_total": 22,
       "history": [
         {
           "gw": 1,
@@ -932,8 +932,8 @@
       "manager": "Alex Leech",
       "team": "Sesko meal deal",
       "rank": 14,
-      "total": 564,
-      "event_total": 21,
+      "total": 566,
+      "event_total": 23,
       "history": [
         {
           "gw": 1,
