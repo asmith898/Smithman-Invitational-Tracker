@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-11-29T17:56:20.651543+00:00",
+  "updated": "2026-11-29T19:07:32.979376+00:00",
   "gameweek": 12,
   "players": [
     {
@@ -648,8 +648,8 @@
       "manager": "David browne",
       "team": "silverlakes",
       "rank": 10,
-      "total": 663,
-      "event_total": 46,
+      "total": 662,
+      "event_total": 45,
       "history": [
         {
           "gw": 1,
@@ -861,8 +861,8 @@
       "manager": "Keaton Smith",
       "team": "better red for djed",
       "rank": 13,
-      "total": 639,
-      "event_total": 46,
+      "total": 644,
+      "event_total": 51,
       "history": [
         {
           "gw": 1,
