@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-11-30T08:56:39.410477+00:00",
+  "updated": "2026-11-30T10:37:29.767183+00:00",
   "gameweek": 12,
   "players": [
     {
@@ -9,8 +9,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 1,
-      "total": 774,
-      "event_total": 56,
+      "total": 778,
+      "event_total": 60,
       "history": [
         {
           "gw": 1,
@@ -360,10 +360,81 @@
       "earned": 0
     },
     {
+      "id": 1697938,
+      "manager": "caellum De gernier",
+      "team": "Clumutd",
+      "rank": 6,
+      "total": 711,
+      "event_total": 57,
+      "history": [
+        {
+          "gw": 1,
+          "points": 46,
+          "total": 46
+        },
+        {
+          "gw": 2,
+          "points": 95,
+          "total": 141
+        },
+        {
+          "gw": 3,
+          "points": 63,
+          "total": 204
+        },
+        {
+          "gw": 4,
+          "points": 84,
+          "total": 288
+        },
+        {
+          "gw": 5,
+          "points": 40,
+          "total": 320
+        },
+        {
+          "gw": 6,
+          "points": 69,
+          "total": 389
+        },
+        {
+          "gw": 7,
+          "points": 71,
+          "total": 460
+        },
+        {
+          "gw": 8,
+          "points": 43,
+          "total": 503
+        },
+        {
+          "gw": 9,
+          "points": 50,
+          "total": 553
+        },
+        {
+          "gw": 10,
+          "points": 63,
+          "total": 616
+        },
+        {
+          "gw": 11,
+          "points": 38,
+          "total": 654
+        },
+        {
+          "gw": 12,
+          "points": 16,
+          "total": 670
+        }
+      ],
+      "earned": 0
+    },
+    {
       "id": 55035,
       "manager": "Cohen Smith",
       "team": "Make emile of it",
-      "rank": 6,
+      "rank": 7,
       "total": 709,
       "event_total": 36,
       "history": [
@@ -429,77 +500,6 @@
         }
       ],
       "earned": 2.25
-    },
-    {
-      "id": 1697938,
-      "manager": "caellum De gernier",
-      "team": "Clumutd",
-      "rank": 7,
-      "total": 705,
-      "event_total": 51,
-      "history": [
-        {
-          "gw": 1,
-          "points": 46,
-          "total": 46
-        },
-        {
-          "gw": 2,
-          "points": 95,
-          "total": 141
-        },
-        {
-          "gw": 3,
-          "points": 63,
-          "total": 204
-        },
-        {
-          "gw": 4,
-          "points": 84,
-          "total": 288
-        },
-        {
-          "gw": 5,
-          "points": 40,
-          "total": 320
-        },
-        {
-          "gw": 6,
-          "points": 69,
-          "total": 389
-        },
-        {
-          "gw": 7,
-          "points": 71,
-          "total": 460
-        },
-        {
-          "gw": 8,
-          "points": 43,
-          "total": 503
-        },
-        {
-          "gw": 9,
-          "points": 50,
-          "total": 553
-        },
-        {
-          "gw": 10,
-          "points": 63,
-          "total": 616
-        },
-        {
-          "gw": 11,
-          "points": 38,
-          "total": 654
-        },
-        {
-          "gw": 12,
-          "points": 16,
-          "total": 670
-        }
-      ],
-      "earned": 0
     },
     {
       "id": 2716734,
@@ -932,8 +932,8 @@
       "manager": "Alex Leech",
       "team": "Sesko meal deal",
       "rank": 14,
-      "total": 584,
-      "event_total": 41,
+      "total": 596,
+      "event_total": 53,
       "history": [
         {
           "gw": 1,
