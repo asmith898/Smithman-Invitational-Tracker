@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-01T20:16:45.813676+00:00",
+  "updated": "2026-12-01T22:10:12.752173+00:00",
   "gameweek": 13,
   "players": [
     {
@@ -237,8 +237,8 @@
       "manager": "Alistair De Gernier",
       "team": "Olympique de Gernier",
       "rank": 4,
-      "total": 736,
-      "event_total": 1,
+      "total": 744,
+      "event_total": 9,
       "history": [
         {
           "gw": 1,
