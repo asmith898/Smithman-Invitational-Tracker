@@ -1,8 +1,8 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-01T18:11:03.175038+00:00",
-  "gameweek": 12,
+  "updated": "2026-12-01T20:16:45.813676+00:00",
+  "gameweek": 13,
   "players": [
     {
       "id": 679383,
@@ -10,7 +10,7 @@
       "team": "Boom-Saka-Laka",
       "rank": 1,
       "total": 778,
-      "event_total": 60,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -71,6 +71,11 @@
           "gw": 12,
           "points": 60,
           "total": 778
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 778
         }
       ],
       "earned": 11.0
@@ -81,7 +86,7 @@
       "team": "Smith must score",
       "rank": 2,
       "total": 767,
-      "event_total": 60,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -142,6 +147,11 @@
           "gw": 12,
           "points": 60,
           "total": 767
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 767
         }
       ],
       "earned": 7.0
@@ -152,7 +162,7 @@
       "team": "Wirtz Team Ever",
       "rank": 3,
       "total": 746,
-      "event_total": 65,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -213,6 +223,11 @@
           "gw": 12,
           "points": 65,
           "total": 746
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 746
         }
       ],
       "earned": 5.5
@@ -222,8 +237,8 @@
       "manager": "Alistair De Gernier",
       "team": "Olympique de Gernier",
       "rank": 4,
-      "total": 735,
-      "event_total": 44,
+      "total": 736,
+      "event_total": 1,
       "history": [
         {
           "gw": 1,
@@ -284,6 +299,11 @@
           "gw": 12,
           "points": 44,
           "total": 735
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 735
         }
       ],
       "earned": 3.0
@@ -294,7 +314,7 @@
       "team": "Red Djed Redemption",
       "rank": 5,
       "total": 721,
-      "event_total": 62,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -355,6 +375,11 @@
           "gw": 12,
           "points": 62,
           "total": 721
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 721
         }
       ],
       "earned": 0
@@ -365,7 +390,7 @@
       "team": "Clumutd",
       "rank": 6,
       "total": 711,
-      "event_total": 57,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -426,6 +451,11 @@
           "gw": 12,
           "points": 57,
           "total": 711
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 711
         }
       ],
       "earned": 0
@@ -436,7 +466,7 @@
       "team": "Make emile of it",
       "rank": 7,
       "total": 709,
-      "event_total": 36,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -497,6 +527,11 @@
           "gw": 12,
           "points": 36,
           "total": 709
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 709
         }
       ],
       "earned": 2.25
@@ -507,7 +542,7 @@
       "team": "Baddadan Burn",
       "rank": 8,
       "total": 672,
-      "event_total": 48,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -568,6 +603,11 @@
           "gw": 12,
           "points": 48,
           "total": 672
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 672
         }
       ],
       "earned": 0
@@ -578,7 +618,7 @@
       "team": "Buckaroo Saka",
       "rank": 9,
       "total": 667,
-      "event_total": 34,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -639,6 +679,11 @@
           "gw": 12,
           "points": 34,
           "total": 667
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 667
         }
       ],
       "earned": 3.75
@@ -649,7 +694,7 @@
       "team": "silverlakes",
       "rank": 10,
       "total": 662,
-      "event_total": 45,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -710,6 +755,11 @@
           "gw": 12,
           "points": 45,
           "total": 662
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 662
         }
       ],
       "earned": 1.5
@@ -720,7 +770,7 @@
       "team": "cunhabruno",
       "rank": 11,
       "total": 657,
-      "event_total": 42,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -781,6 +831,11 @@
           "gw": 12,
           "points": 42,
           "total": 657
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 657
         }
       ],
       "earned": 0
@@ -791,7 +846,7 @@
       "team": "2nd Try FC",
       "rank": 12,
       "total": 655,
-      "event_total": 64,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -852,6 +907,11 @@
           "gw": 12,
           "points": 64,
           "total": 655
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 655
         }
       ],
       "earned": 0
@@ -862,7 +922,7 @@
       "team": "better red for djed",
       "rank": 13,
       "total": 644,
-      "event_total": 51,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -923,6 +983,11 @@
           "gw": 12,
           "points": 51,
           "total": 644
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "total": 644
         }
       ],
       "earned": 0
@@ -933,7 +998,7 @@
       "team": "Sesko meal deal",
       "rank": 14,
       "total": 596,
-      "event_total": 53,
+      "event_total": 0,
       "history": [
         {
           "gw": 1,
@@ -993,6 +1058,11 @@
         {
           "gw": 12,
           "points": 53,
+          "total": 596
+        },
+        {
+          "gw": 13,
+          "points": 0,
           "total": 596
         }
       ],
