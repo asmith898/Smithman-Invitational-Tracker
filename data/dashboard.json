@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-03T19:13:21.669753+00:00",
+  "updated": "2026-12-03T21:15:28.758786+00:00",
   "gameweek": 13,
   "players": [
     {
@@ -9,8 +9,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 1,
-      "total": 814,
-      "event_total": 36,
+      "total": 816,
+      "event_total": 38,
       "history": [
         {
           "gw": 1,
@@ -85,8 +85,8 @@
       "manager": "Tony Smith",
       "team": "Wirtz Team Ever",
       "rank": 2,
-      "total": 805,
-      "event_total": 59,
+      "total": 806,
+      "event_total": 60,
       "history": [
         {
           "gw": 1,
@@ -227,7 +227,7 @@
         {
           "gw": 13,
           "points": 34,
-          "total": 767
+          "total": 801
         }
       ],
       "earned": 7.0
@@ -237,8 +237,8 @@
       "manager": "Alistair De Gernier",
       "team": "Olympique de Gernier",
       "rank": 4,
-      "total": 785,
-      "event_total": 50,
+      "total": 786,
+      "event_total": 51,
       "history": [
         {
           "gw": 1,
@@ -389,8 +389,8 @@
       "manager": "Rich Knight",
       "team": "Red Djed Redemption",
       "rank": 6,
-      "total": 756,
-      "event_total": 35,
+      "total": 757,
+      "event_total": 36,
       "history": [
         {
           "gw": 1,
@@ -845,8 +845,8 @@
       "manager": "Chris Smith",
       "team": "Buckaroo Saka",
       "rank": 12,
-      "total": 692,
-      "event_total": 25,
+      "total": 693,
+      "event_total": 26,
       "history": [
         {
           "gw": 1,
