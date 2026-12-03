@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-03T21:15:28.758786+00:00",
+  "updated": "2026-12-03T22:57:32.932072+00:00",
   "gameweek": 13,
   "players": [
     {
@@ -9,8 +9,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 1,
-      "total": 816,
-      "event_total": 38,
+      "total": 818,
+      "event_total": 40,
       "history": [
         {
           "gw": 1,
@@ -74,8 +74,8 @@
         },
         {
           "gw": 13,
-          "points": 36,
-          "total": 778
+          "points": 40,
+          "total": 814
         }
       ],
       "earned": 11.0
@@ -85,8 +85,8 @@
       "manager": "Tony Smith",
       "team": "Wirtz Team Ever",
       "rank": 2,
-      "total": 806,
-      "event_total": 60,
+      "total": 808,
+      "event_total": 62,
       "history": [
         {
           "gw": 1,
@@ -150,8 +150,8 @@
         },
         {
           "gw": 13,
-          "points": 59,
-          "total": 746
+          "points": 62,
+          "total": 805
         }
       ],
       "earned": 5.5
@@ -237,8 +237,8 @@
       "manager": "Alistair De Gernier",
       "team": "Olympique de Gernier",
       "rank": 4,
-      "total": 786,
-      "event_total": 51,
+      "total": 788,
+      "event_total": 53,
       "history": [
         {
           "gw": 1,
@@ -302,8 +302,8 @@
         },
         {
           "gw": 13,
-          "points": 48,
-          "total": 744
+          "points": 53,
+          "total": 783
         }
       ],
       "earned": 3.0
@@ -378,8 +378,8 @@
         },
         {
           "gw": 13,
-          "points": 66,
-          "total": 711
+          "points": 65,
+          "total": 777
         }
       ],
       "earned": 0
@@ -389,8 +389,8 @@
       "manager": "Rich Knight",
       "team": "Red Djed Redemption",
       "rank": 6,
-      "total": 757,
-      "event_total": 36,
+      "total": 759,
+      "event_total": 38,
       "history": [
         {
           "gw": 1,
@@ -454,8 +454,8 @@
         },
         {
           "gw": 13,
-          "points": 35,
-          "total": 721
+          "points": 38,
+          "total": 756
         }
       ],
       "earned": 0
@@ -530,8 +530,8 @@
         },
         {
           "gw": 13,
-          "points": 42,
-          "total": 709
+          "points": 44,
+          "total": 751
         }
       ],
       "earned": 2.25
@@ -606,8 +606,8 @@
         },
         {
           "gw": 13,
-          "points": 54,
-          "total": 672
+          "points": 53,
+          "total": 726
         }
       ],
       "earned": 0
@@ -682,8 +682,8 @@
         },
         {
           "gw": 13,
-          "points": 40,
-          "total": 662
+          "points": 39,
+          "total": 702
         }
       ],
       "earned": 1.5
@@ -759,16 +759,92 @@
         {
           "gw": 13,
           "points": 41,
-          "total": 657
+          "total": 698
         }
       ],
       "earned": 0
     },
     {
+      "id": 1823287,
+      "manager": "Chris Smith",
+      "team": "Buckaroo Saka",
+      "rank": 11,
+      "total": 695,
+      "event_total": 28,
+      "history": [
+        {
+          "gw": 1,
+          "points": 42,
+          "total": 42
+        },
+        {
+          "gw": 2,
+          "points": 50,
+          "total": 92
+        },
+        {
+          "gw": 3,
+          "points": 66,
+          "total": 158
+        },
+        {
+          "gw": 4,
+          "points": 68,
+          "total": 226
+        },
+        {
+          "gw": 5,
+          "points": 34,
+          "total": 260
+        },
+        {
+          "gw": 6,
+          "points": 50,
+          "total": 310
+        },
+        {
+          "gw": 7,
+          "points": 78,
+          "total": 388
+        },
+        {
+          "gw": 8,
+          "points": 70,
+          "total": 458
+        },
+        {
+          "gw": 9,
+          "points": 52,
+          "total": 502
+        },
+        {
+          "gw": 10,
+          "points": 99,
+          "total": 601
+        },
+        {
+          "gw": 11,
+          "points": 32,
+          "total": 633
+        },
+        {
+          "gw": 12,
+          "points": 34,
+          "total": 667
+        },
+        {
+          "gw": 13,
+          "points": 28,
+          "total": 692
+        }
+      ],
+      "earned": 3.75
+    },
+    {
       "id": 2510079,
       "manager": "Luke Stonehouse",
       "team": "2nd Try FC",
-      "rank": 11,
+      "rank": 12,
       "total": 694,
       "event_total": 39,
       "history": [
@@ -834,87 +910,11 @@
         },
         {
           "gw": 13,
-          "points": 40,
-          "total": 655
+          "points": 39,
+          "total": 695
         }
       ],
       "earned": 0
-    },
-    {
-      "id": 1823287,
-      "manager": "Chris Smith",
-      "team": "Buckaroo Saka",
-      "rank": 12,
-      "total": 693,
-      "event_total": 26,
-      "history": [
-        {
-          "gw": 1,
-          "points": 42,
-          "total": 42
-        },
-        {
-          "gw": 2,
-          "points": 50,
-          "total": 92
-        },
-        {
-          "gw": 3,
-          "points": 66,
-          "total": 158
-        },
-        {
-          "gw": 4,
-          "points": 68,
-          "total": 226
-        },
-        {
-          "gw": 5,
-          "points": 34,
-          "total": 260
-        },
-        {
-          "gw": 6,
-          "points": 50,
-          "total": 310
-        },
-        {
-          "gw": 7,
-          "points": 78,
-          "total": 388
-        },
-        {
-          "gw": 8,
-          "points": 70,
-          "total": 458
-        },
-        {
-          "gw": 9,
-          "points": 52,
-          "total": 502
-        },
-        {
-          "gw": 10,
-          "points": 99,
-          "total": 601
-        },
-        {
-          "gw": 11,
-          "points": 32,
-          "total": 633
-        },
-        {
-          "gw": 12,
-          "points": 34,
-          "total": 667
-        },
-        {
-          "gw": 13,
-          "points": 25,
-          "total": 667
-        }
-      ],
-      "earned": 3.75
     },
     {
       "id": 342827,
@@ -986,8 +986,8 @@
         },
         {
           "gw": 13,
-          "points": 42,
-          "total": 644
+          "points": 43,
+          "total": 686
         }
       ],
       "earned": 0
@@ -1063,7 +1063,7 @@
         {
           "gw": 13,
           "points": 36,
-          "total": 596
+          "total": 632
         }
       ],
       "earned": 0
