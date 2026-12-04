@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-04T12:18:23.050845+00:00",
+  "updated": "2026-12-04T14:30:14.190760+00:00",
   "gameweek": 13,
   "players": [
     {
@@ -75,7 +75,7 @@
         {
           "gw": 13,
           "points": 41,
-          "total": 818
+          "total": 819
         }
       ],
       "earned": 11.0
@@ -227,7 +227,7 @@
         {
           "gw": 13,
           "points": 39,
-          "total": 801
+          "total": 806
         }
       ],
       "earned": 7.0
@@ -382,7 +382,7 @@
           "total": 776
         }
       ],
-      "earned": 0
+      "earned": 1.5
     },
     {
       "id": 2595541,
@@ -455,7 +455,7 @@
         {
           "gw": 13,
           "points": 43,
-          "total": 759
+          "total": 764
         }
       ],
       "earned": 0
@@ -531,7 +531,7 @@
         {
           "gw": 13,
           "points": 46,
-          "total": 753
+          "total": 755
         }
       ],
       "earned": 2.25
@@ -607,7 +607,7 @@
         {
           "gw": 13,
           "points": 55,
-          "total": 725
+          "total": 727
         }
       ],
       "earned": 0
@@ -683,7 +683,7 @@
         {
           "gw": 13,
           "points": 41,
-          "total": 701
+          "total": 703
         }
       ],
       "earned": 1.5
@@ -759,7 +759,7 @@
         {
           "gw": 13,
           "points": 45,
-          "total": 698
+          "total": 702
         }
       ],
       "earned": 0
@@ -835,7 +835,7 @@
         {
           "gw": 13,
           "points": 40,
-          "total": 694
+          "total": 695
         }
       ],
       "earned": 0
@@ -987,7 +987,7 @@
         {
           "gw": 13,
           "points": 48,
-          "total": 687
+          "total": 692
         }
       ],
       "earned": 0
@@ -1063,7 +1063,7 @@
         {
           "gw": 13,
           "points": 39,
-          "total": 632
+          "total": 635
         }
       ],
       "earned": 0
@@ -1158,6 +1158,13 @@
       "type": "Gameweek",
       "period": "12",
       "id": 2152005,
+      "amount": 1.5,
+      "points": 65
+    },
+    {
+      "type": "Gameweek",
+      "period": "13",
+      "id": 1697938,
       "amount": 1.5,
       "points": 65
     },
