@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-03T22:57:32.932072+00:00",
+  "updated": "2026-12-04T01:24:22.079521+00:00",
   "gameweek": 13,
   "players": [
     {
@@ -75,7 +75,7 @@
         {
           "gw": 13,
           "points": 40,
-          "total": 814
+          "total": 818
         }
       ],
       "earned": 11.0
@@ -151,7 +151,7 @@
         {
           "gw": 13,
           "points": 62,
-          "total": 805
+          "total": 808
         }
       ],
       "earned": 5.5
@@ -303,7 +303,7 @@
         {
           "gw": 13,
           "points": 53,
-          "total": 783
+          "total": 788
         }
       ],
       "earned": 3.0
@@ -379,7 +379,7 @@
         {
           "gw": 13,
           "points": 65,
-          "total": 777
+          "total": 776
         }
       ],
       "earned": 0
@@ -455,7 +455,7 @@
         {
           "gw": 13,
           "points": 38,
-          "total": 756
+          "total": 759
         }
       ],
       "earned": 0
@@ -531,7 +531,7 @@
         {
           "gw": 13,
           "points": 44,
-          "total": 751
+          "total": 753
         }
       ],
       "earned": 2.25
@@ -607,7 +607,7 @@
         {
           "gw": 13,
           "points": 53,
-          "total": 726
+          "total": 725
         }
       ],
       "earned": 0
@@ -683,7 +683,7 @@
         {
           "gw": 13,
           "points": 39,
-          "total": 702
+          "total": 701
         }
       ],
       "earned": 1.5
@@ -835,7 +835,7 @@
         {
           "gw": 13,
           "points": 28,
-          "total": 692
+          "total": 695
         }
       ],
       "earned": 3.75
@@ -911,7 +911,7 @@
         {
           "gw": 13,
           "points": 39,
-          "total": 695
+          "total": 694
         }
       ],
       "earned": 0
@@ -987,7 +987,7 @@
         {
           "gw": 13,
           "points": 43,
-          "total": 686
+          "total": 687
         }
       ],
       "earned": 0
