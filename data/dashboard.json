@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-06T14:15:03.557540+00:00",
+  "updated": "2026-12-06T15:03:39.729025+00:00",
   "gameweek": 14,
   "players": [
     {
@@ -167,10 +167,91 @@
       "earned": 7.0
     },
     {
+      "id": 1697938,
+      "manager": "caellum De gernier",
+      "team": "Clumutd",
+      "rank": 3,
+      "total": 845,
+      "event_total": 69,
+      "history": [
+        {
+          "gw": 1,
+          "points": 46,
+          "total": 46
+        },
+        {
+          "gw": 2,
+          "points": 95,
+          "total": 141
+        },
+        {
+          "gw": 3,
+          "points": 63,
+          "total": 204
+        },
+        {
+          "gw": 4,
+          "points": 84,
+          "total": 288
+        },
+        {
+          "gw": 5,
+          "points": 40,
+          "total": 320
+        },
+        {
+          "gw": 6,
+          "points": 69,
+          "total": 389
+        },
+        {
+          "gw": 7,
+          "points": 71,
+          "total": 460
+        },
+        {
+          "gw": 8,
+          "points": 43,
+          "total": 503
+        },
+        {
+          "gw": 9,
+          "points": 50,
+          "total": 553
+        },
+        {
+          "gw": 10,
+          "points": 63,
+          "total": 616
+        },
+        {
+          "gw": 11,
+          "points": 38,
+          "total": 654
+        },
+        {
+          "gw": 12,
+          "points": 57,
+          "total": 711
+        },
+        {
+          "gw": 13,
+          "points": 65,
+          "total": 776
+        },
+        {
+          "gw": 14,
+          "points": 61,
+          "total": 837
+        }
+      ],
+      "earned": 1.5
+    },
+    {
       "id": 2152005,
       "manager": "Tony Smith",
       "team": "Wirtz Team Ever",
-      "rank": 3,
+      "rank": 4,
       "total": 839,
       "event_total": 31,
       "history": [
@@ -246,87 +327,6 @@
         }
       ],
       "earned": 5.5
-    },
-    {
-      "id": 1697938,
-      "manager": "caellum De gernier",
-      "team": "Clumutd",
-      "rank": 4,
-      "total": 838,
-      "event_total": 62,
-      "history": [
-        {
-          "gw": 1,
-          "points": 46,
-          "total": 46
-        },
-        {
-          "gw": 2,
-          "points": 95,
-          "total": 141
-        },
-        {
-          "gw": 3,
-          "points": 63,
-          "total": 204
-        },
-        {
-          "gw": 4,
-          "points": 84,
-          "total": 288
-        },
-        {
-          "gw": 5,
-          "points": 40,
-          "total": 320
-        },
-        {
-          "gw": 6,
-          "points": 69,
-          "total": 389
-        },
-        {
-          "gw": 7,
-          "points": 71,
-          "total": 460
-        },
-        {
-          "gw": 8,
-          "points": 43,
-          "total": 503
-        },
-        {
-          "gw": 9,
-          "points": 50,
-          "total": 553
-        },
-        {
-          "gw": 10,
-          "points": 63,
-          "total": 616
-        },
-        {
-          "gw": 11,
-          "points": 38,
-          "total": 654
-        },
-        {
-          "gw": 12,
-          "points": 57,
-          "total": 711
-        },
-        {
-          "gw": 13,
-          "points": 65,
-          "total": 776
-        },
-        {
-          "gw": 14,
-          "points": 61,
-          "total": 837
-        }
-      ],
-      "earned": 1.5
     },
     {
       "id": 4733756,
@@ -657,8 +657,8 @@
       "manager": "Saurav V",
       "team": "cunhabruno",
       "rank": 9,
-      "total": 754,
-      "event_total": 52,
+      "total": 761,
+      "event_total": 59,
       "history": [
         {
           "gw": 1,
