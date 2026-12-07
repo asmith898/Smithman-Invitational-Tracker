@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-07T10:33:23.659893+00:00",
+  "updated": "2026-12-07T12:16:05.698803+00:00",
   "gameweek": 14,
   "players": [
     {
@@ -245,7 +245,7 @@
           "total": 845
         }
       ],
-      "earned": 1.5
+      "earned": 3.0
     },
     {
       "id": 2152005,
@@ -1133,7 +1133,7 @@
         {
           "gw": 14,
           "points": 41,
-          "total": 674
+          "total": 676
         }
       ],
       "earned": 0
@@ -1237,6 +1237,13 @@
       "id": 1697938,
       "amount": 1.5,
       "points": 65
+    },
+    {
+      "type": "Gameweek",
+      "period": "14",
+      "id": 1697938,
+      "amount": 1.5,
+      "points": 69
     },
     {
       "type": "Month",
