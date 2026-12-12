@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-12T21:20:47.802014+00:00",
+  "updated": "2026-12-12T23:11:54.125324+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -84,8 +84,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 867
+          "points": 29,
+          "total": 896
         }
       ],
       "earned": 11.0
@@ -170,8 +170,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 855
+          "points": 20,
+          "total": 875
         }
       ],
       "earned": 7.0
@@ -256,8 +256,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 845
+          "points": 24,
+          "total": 869
         }
       ],
       "earned": 3.0
@@ -342,8 +342,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 840
+          "points": 23,
+          "total": 863
         }
       ],
       "earned": 5.5
@@ -428,8 +428,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 828
+          "points": 26,
+          "total": 854
         }
       ],
       "earned": 3.0
@@ -514,8 +514,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 811
+          "points": 23,
+          "total": 834
         }
       ],
       "earned": 2.25
@@ -600,8 +600,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 796
+          "points": 15,
+          "total": 811
         }
       ],
       "earned": 0
@@ -686,8 +686,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 775
+          "points": 27,
+          "total": 802
         }
       ],
       "earned": 0
@@ -772,8 +772,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 748
+          "points": 33,
+          "total": 781
         }
       ],
       "earned": 0
@@ -858,8 +858,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 742
+          "points": 33,
+          "total": 775
         }
       ],
       "earned": 1.5
@@ -944,8 +944,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 767
+          "points": 6,
+          "total": 773
         }
       ],
       "earned": 0
@@ -1030,8 +1030,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 749
+          "points": 23,
+          "total": 772
         }
       ],
       "earned": 0
@@ -1116,8 +1116,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 743
+          "points": 11,
+          "total": 754
         }
       ],
       "earned": 3.75
@@ -1202,8 +1202,8 @@
         },
         {
           "gw": 15,
-          "points": 0,
-          "total": 676
+          "points": 34,
+          "total": 710
         }
       ],
       "earned": 0
