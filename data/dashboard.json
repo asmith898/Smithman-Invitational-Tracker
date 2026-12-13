@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-13T19:26:53.794670+00:00",
+  "updated": "2026-12-13T21:13:10.755193+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -951,10 +951,96 @@
       "earned": 0
     },
     {
+      "id": 1823287,
+      "manager": "Chris Smith",
+      "team": "Buckaroo Saka",
+      "rank": 12,
+      "total": 791,
+      "event_total": 48,
+      "history": [
+        {
+          "gw": 1,
+          "points": 42,
+          "total": 42
+        },
+        {
+          "gw": 2,
+          "points": 50,
+          "total": 92
+        },
+        {
+          "gw": 3,
+          "points": 66,
+          "total": 158
+        },
+        {
+          "gw": 4,
+          "points": 68,
+          "total": 226
+        },
+        {
+          "gw": 5,
+          "points": 34,
+          "total": 260
+        },
+        {
+          "gw": 6,
+          "points": 50,
+          "total": 310
+        },
+        {
+          "gw": 7,
+          "points": 78,
+          "total": 388
+        },
+        {
+          "gw": 8,
+          "points": 70,
+          "total": 458
+        },
+        {
+          "gw": 9,
+          "points": 52,
+          "total": 502
+        },
+        {
+          "gw": 10,
+          "points": 99,
+          "total": 601
+        },
+        {
+          "gw": 11,
+          "points": 32,
+          "total": 633
+        },
+        {
+          "gw": 12,
+          "points": 34,
+          "total": 667
+        },
+        {
+          "gw": 13,
+          "points": 28,
+          "total": 695
+        },
+        {
+          "gw": 14,
+          "points": 48,
+          "total": 743
+        },
+        {
+          "gw": 15,
+          "points": 11,
+          "total": 754
+        }
+      ],
+      "earned": 3.75
+    },
+    {
       "id": 342827,
       "manager": "Keaton Smith",
       "team": "better red for djed",
-      "rank": 12,
+      "rank": 13,
       "total": 789,
       "event_total": 40,
       "history": [
@@ -1035,92 +1121,6 @@
         }
       ],
       "earned": 0
-    },
-    {
-      "id": 1823287,
-      "manager": "Chris Smith",
-      "team": "Buckaroo Saka",
-      "rank": 13,
-      "total": 779,
-      "event_total": 36,
-      "history": [
-        {
-          "gw": 1,
-          "points": 42,
-          "total": 42
-        },
-        {
-          "gw": 2,
-          "points": 50,
-          "total": 92
-        },
-        {
-          "gw": 3,
-          "points": 66,
-          "total": 158
-        },
-        {
-          "gw": 4,
-          "points": 68,
-          "total": 226
-        },
-        {
-          "gw": 5,
-          "points": 34,
-          "total": 260
-        },
-        {
-          "gw": 6,
-          "points": 50,
-          "total": 310
-        },
-        {
-          "gw": 7,
-          "points": 78,
-          "total": 388
-        },
-        {
-          "gw": 8,
-          "points": 70,
-          "total": 458
-        },
-        {
-          "gw": 9,
-          "points": 52,
-          "total": 502
-        },
-        {
-          "gw": 10,
-          "points": 99,
-          "total": 601
-        },
-        {
-          "gw": 11,
-          "points": 32,
-          "total": 633
-        },
-        {
-          "gw": 12,
-          "points": 34,
-          "total": 667
-        },
-        {
-          "gw": 13,
-          "points": 28,
-          "total": 695
-        },
-        {
-          "gw": 14,
-          "points": 48,
-          "total": 743
-        },
-        {
-          "gw": 15,
-          "points": 11,
-          "total": 754
-        }
-      ],
-      "earned": 3.75
     },
     {
       "id": 1660659,
