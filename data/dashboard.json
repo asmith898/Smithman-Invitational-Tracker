@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-13T10:40:35.408248+00:00",
+  "updated": "2026-12-13T12:14:34.360661+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -1127,8 +1127,8 @@
       "manager": "Alex Leech",
       "team": "Sesko meal deal",
       "rank": 14,
-      "total": 710,
-      "event_total": 34,
+      "total": 709,
+      "event_total": 33,
       "history": [
         {
           "gw": 1,
