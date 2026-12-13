@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-12T23:11:54.125324+00:00",
+  "updated": "2026-12-13T00:19:04.323210+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -955,8 +955,8 @@
       "manager": "Keaton Smith",
       "team": "better red for djed",
       "rank": 12,
-      "total": 772,
-      "event_total": 23,
+      "total": 771,
+      "event_total": 22,
       "history": [
         {
           "gw": 1,
