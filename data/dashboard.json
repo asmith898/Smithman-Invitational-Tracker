@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-14T20:34:41.759475+00:00",
+  "updated": "2026-12-14T22:23:22.389034+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -9,8 +9,8 @@
       "manager": "Tony Smith",
       "team": "Wirtz Team Ever",
       "rank": 1,
-      "total": 924,
-      "event_total": 84,
+      "total": 926,
+      "event_total": 86,
       "history": [
         {
           "gw": 1,
@@ -181,8 +181,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 3,
-      "total": 910,
-      "event_total": 43,
+      "total": 912,
+      "event_total": 45,
       "history": [
         {
           "gw": 1,
@@ -267,8 +267,8 @@
       "manager": "Alistair De Gernier",
       "team": "Olympique de Gernier",
       "rank": 4,
-      "total": 888,
-      "event_total": 60,
+      "total": 890,
+      "event_total": 62,
       "history": [
         {
           "gw": 1,
@@ -439,8 +439,8 @@
       "manager": "Cohen Smith",
       "team": "Make emile of it",
       "rank": 6,
-      "total": 879,
-      "event_total": 68,
+      "total": 880,
+      "event_total": 69,
       "history": [
         {
           "gw": 1,
@@ -525,8 +525,8 @@
       "manager": "Rich Knight",
       "team": "Red Djed Redemption",
       "rank": 7,
-      "total": 849,
-      "event_total": 53,
+      "total": 851,
+      "event_total": 55,
       "history": [
         {
           "gw": 1,
@@ -697,8 +697,8 @@
       "manager": "Saurav V",
       "team": "cunhabruno",
       "rank": 9,
-      "total": 822,
-      "event_total": 55,
+      "total": 830,
+      "event_total": 63,
       "history": [
         {
           "gw": 1,
@@ -951,10 +951,96 @@
       "earned": 0
     },
     {
+      "id": 1823287,
+      "manager": "Chris Smith",
+      "team": "Buckaroo Saka",
+      "rank": 12,
+      "total": 791,
+      "event_total": 48,
+      "history": [
+        {
+          "gw": 1,
+          "points": 42,
+          "total": 42
+        },
+        {
+          "gw": 2,
+          "points": 50,
+          "total": 92
+        },
+        {
+          "gw": 3,
+          "points": 66,
+          "total": 158
+        },
+        {
+          "gw": 4,
+          "points": 68,
+          "total": 226
+        },
+        {
+          "gw": 5,
+          "points": 34,
+          "total": 260
+        },
+        {
+          "gw": 6,
+          "points": 50,
+          "total": 310
+        },
+        {
+          "gw": 7,
+          "points": 78,
+          "total": 388
+        },
+        {
+          "gw": 8,
+          "points": 70,
+          "total": 458
+        },
+        {
+          "gw": 9,
+          "points": 52,
+          "total": 502
+        },
+        {
+          "gw": 10,
+          "points": 99,
+          "total": 601
+        },
+        {
+          "gw": 11,
+          "points": 32,
+          "total": 633
+        },
+        {
+          "gw": 12,
+          "points": 34,
+          "total": 667
+        },
+        {
+          "gw": 13,
+          "points": 28,
+          "total": 695
+        },
+        {
+          "gw": 14,
+          "points": 48,
+          "total": 743
+        },
+        {
+          "gw": 15,
+          "points": 48,
+          "total": 791
+        }
+      ],
+      "earned": 3.75
+    },
+    {
       "id": 342827,
       "manager": "Keaton Smith",
       "team": "better red for djed",
-      "rank": 12,
+      "rank": 13,
       "total": 789,
       "event_total": 40,
       "history": [
@@ -1035,92 +1121,6 @@
         }
       ],
       "earned": 0
-    },
-    {
-      "id": 1823287,
-      "manager": "Chris Smith",
-      "team": "Buckaroo Saka",
-      "rank": 13,
-      "total": 789,
-      "event_total": 46,
-      "history": [
-        {
-          "gw": 1,
-          "points": 42,
-          "total": 42
-        },
-        {
-          "gw": 2,
-          "points": 50,
-          "total": 92
-        },
-        {
-          "gw": 3,
-          "points": 66,
-          "total": 158
-        },
-        {
-          "gw": 4,
-          "points": 68,
-          "total": 226
-        },
-        {
-          "gw": 5,
-          "points": 34,
-          "total": 260
-        },
-        {
-          "gw": 6,
-          "points": 50,
-          "total": 310
-        },
-        {
-          "gw": 7,
-          "points": 78,
-          "total": 388
-        },
-        {
-          "gw": 8,
-          "points": 70,
-          "total": 458
-        },
-        {
-          "gw": 9,
-          "points": 52,
-          "total": 502
-        },
-        {
-          "gw": 10,
-          "points": 99,
-          "total": 601
-        },
-        {
-          "gw": 11,
-          "points": 32,
-          "total": 633
-        },
-        {
-          "gw": 12,
-          "points": 34,
-          "total": 667
-        },
-        {
-          "gw": 13,
-          "points": 28,
-          "total": 695
-        },
-        {
-          "gw": 14,
-          "points": 48,
-          "total": 743
-        },
-        {
-          "gw": 15,
-          "points": 48,
-          "total": 791
-        }
-      ],
-      "earned": 3.75
     },
     {
       "id": 1660659,
