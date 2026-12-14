@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-13T22:25:06.414257+00:00",
+  "updated": "2026-12-14T00:12:05.569182+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -85,7 +85,7 @@
         {
           "gw": 15,
           "points": 86,
-          "total": 863
+          "total": 926
         }
       ],
       "earned": 5.5
@@ -171,7 +171,7 @@
         {
           "gw": 15,
           "points": 61,
-          "total": 875
+          "total": 916
         }
       ],
       "earned": 7.0
@@ -257,7 +257,7 @@
         {
           "gw": 15,
           "points": 45,
-          "total": 896
+          "total": 912
         }
       ],
       "earned": 11.0
@@ -343,7 +343,7 @@
         {
           "gw": 15,
           "points": 62,
-          "total": 854
+          "total": 890
         }
       ],
       "earned": 3.0
@@ -429,7 +429,7 @@
         {
           "gw": 15,
           "points": 42,
-          "total": 869
+          "total": 887
         }
       ],
       "earned": 3.0
@@ -515,7 +515,7 @@
         {
           "gw": 15,
           "points": 68,
-          "total": 834
+          "total": 879
         }
       ],
       "earned": 2.25
@@ -601,7 +601,7 @@
         {
           "gw": 15,
           "points": 55,
-          "total": 811
+          "total": 851
         }
       ],
       "earned": 0
@@ -687,7 +687,7 @@
         {
           "gw": 15,
           "points": 64,
-          "total": 802
+          "total": 839
         }
       ],
       "earned": 0
@@ -773,7 +773,7 @@
         {
           "gw": 15,
           "points": 54,
-          "total": 773
+          "total": 821
         }
       ],
       "earned": 0
@@ -859,7 +859,7 @@
         {
           "gw": 15,
           "points": 62,
-          "total": 775
+          "total": 804
         }
       ],
       "earned": 1.5
@@ -945,7 +945,7 @@
         {
           "gw": 15,
           "points": 49,
-          "total": 781
+          "total": 797
         }
       ],
       "earned": 0
@@ -1031,7 +1031,7 @@
         {
           "gw": 15,
           "points": 48,
-          "total": 754
+          "total": 791
         }
       ],
       "earned": 3.75
@@ -1117,7 +1117,7 @@
         {
           "gw": 15,
           "points": 40,
-          "total": 772
+          "total": 789
         }
       ],
       "earned": 0
@@ -1203,7 +1203,7 @@
         {
           "gw": 15,
           "points": 77,
-          "total": 710
+          "total": 753
         }
       ],
       "earned": 0
