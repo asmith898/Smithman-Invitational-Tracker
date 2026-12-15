@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-15T10:59:29.901656+00:00",
+  "updated": "2026-12-15T12:45:07.458366+00:00",
   "gameweek": 15,
   "players": [
     {
@@ -85,10 +85,10 @@
         {
           "gw": 15,
           "points": 94,
-          "total": 926
+          "total": 934
         }
       ],
-      "earned": 5.5
+      "earned": 7.0
     },
     {
       "id": 338862,
@@ -171,7 +171,7 @@
         {
           "gw": 15,
           "points": 67,
-          "total": 916
+          "total": 922
         }
       ],
       "earned": 7.0
@@ -257,7 +257,7 @@
         {
           "gw": 15,
           "points": 53,
-          "total": 912
+          "total": 920
         }
       ],
       "earned": 11.0
@@ -343,7 +343,7 @@
         {
           "gw": 15,
           "points": 64,
-          "total": 890
+          "total": 892
         }
       ],
       "earned": 3.0
@@ -429,7 +429,7 @@
         {
           "gw": 15,
           "points": 44,
-          "total": 887
+          "total": 889
         }
       ],
       "earned": 3.0
@@ -601,7 +601,7 @@
         {
           "gw": 15,
           "points": 58,
-          "total": 851
+          "total": 854
         }
       ],
       "earned": 0
@@ -687,7 +687,7 @@
         {
           "gw": 15,
           "points": 67,
-          "total": 839
+          "total": 842
         }
       ],
       "earned": 0
@@ -773,7 +773,7 @@
         {
           "gw": 15,
           "points": 69,
-          "total": 830
+          "total": 836
         }
       ],
       "earned": 0
@@ -859,7 +859,7 @@
         {
           "gw": 15,
           "points": 59,
-          "total": 797
+          "total": 807
         }
       ],
       "earned": 0
@@ -945,7 +945,7 @@
         {
           "gw": 15,
           "points": 64,
-          "total": 804
+          "total": 806
         }
       ],
       "earned": 1.5
@@ -1031,7 +1031,7 @@
         {
           "gw": 15,
           "points": 51,
-          "total": 791
+          "total": 794
         }
       ],
       "earned": 3.75
@@ -1117,7 +1117,7 @@
         {
           "gw": 15,
           "points": 42,
-          "total": 789
+          "total": 791
         }
       ],
       "earned": 0
@@ -1314,6 +1314,13 @@
       "id": 1697938,
       "amount": 1.5,
       "points": 69
+    },
+    {
+      "type": "Gameweek",
+      "period": "15",
+      "id": 2152005,
+      "amount": 1.5,
+      "points": 94
     },
     {
       "type": "Month",
