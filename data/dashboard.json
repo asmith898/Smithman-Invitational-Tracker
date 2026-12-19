@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-19T13:49:05.270234+00:00",
+  "updated": "2026-12-19T14:43:40.280925+00:00",
   "gameweek": 16,
   "players": [
     {
@@ -9,8 +9,8 @@
       "manager": "Tony Smith",
       "team": "Wirtz Team Ever",
       "rank": 1,
-      "total": 955,
-      "event_total": 21,
+      "total": 959,
+      "event_total": 25,
       "history": [
         {
           "gw": 1,
@@ -100,8 +100,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 2,
-      "total": 941,
-      "event_total": 21,
+      "total": 945,
+      "event_total": 25,
       "history": [
         {
           "gw": 1,
@@ -555,8 +555,8 @@
       "manager": "Rich Knight",
       "team": "Red Djed Redemption",
       "rank": 7,
-      "total": 871,
-      "event_total": 17,
+      "total": 872,
+      "event_total": 18,
       "history": [
         {
           "gw": 1,
@@ -828,8 +828,8 @@
       "manager": "Luke Stonehouse",
       "team": "2nd Try FC",
       "rank": 10,
-      "total": 824,
-      "event_total": 17,
+      "total": 825,
+      "event_total": 18,
       "history": [
         {
           "gw": 1,
@@ -1192,8 +1192,8 @@
       "manager": "Alex Leech",
       "team": "Sesko meal deal",
       "rank": 14,
-      "total": 754,
-      "event_total": 1,
+      "total": 756,
+      "event_total": 3,
       "history": [
         {
           "gw": 1,
