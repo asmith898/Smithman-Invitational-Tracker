@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-20T19:48:05.665672+00:00",
+  "updated": "2026-12-20T21:02:30.256948+00:00",
   "gameweek": 16,
   "players": [
     {
@@ -90,7 +90,7 @@
         {
           "gw": 16,
           "points": 115,
-          "total": 1027
+          "total": 1049
         }
       ],
       "earned": 7.0
@@ -100,8 +100,8 @@
       "manager": "Jon Foreman",
       "team": "Smith must score",
       "rank": 2,
-      "total": 1002,
-      "event_total": 84,
+      "total": 1001,
+      "event_total": 83,
       "history": [
         {
           "gw": 1,
@@ -181,7 +181,7 @@
         {
           "gw": 16,
           "points": 84,
-          "total": 973
+          "total": 1002
         }
       ],
       "earned": 7.0
@@ -191,8 +191,8 @@
       "manager": "Dave Stutters",
       "team": "Boom-Saka-Laka",
       "rank": 3,
-      "total": 999,
-      "event_total": 79,
+      "total": 998,
+      "event_total": 78,
       "history": [
         {
           "gw": 1,
@@ -272,7 +272,7 @@
         {
           "gw": 16,
           "points": 79,
-          "total": 977
+          "total": 999
         }
       ],
       "earned": 11.0
@@ -363,7 +363,7 @@
         {
           "gw": 16,
           "points": 84,
-          "total": 941
+          "total": 973
         }
       ],
       "earned": 3.0
@@ -454,7 +454,7 @@
         {
           "gw": 16,
           "points": 80,
-          "total": 945
+          "total": 972
         }
       ],
       "earned": 3.0
@@ -545,7 +545,7 @@
         {
           "gw": 16,
           "points": 74,
-          "total": 918
+          "total": 954
         }
       ],
       "earned": 2.25
@@ -636,7 +636,7 @@
         {
           "gw": 16,
           "points": 92,
-          "total": 918
+          "total": 946
         }
       ],
       "earned": 0
@@ -727,7 +727,7 @@
         {
           "gw": 16,
           "points": 80,
-          "total": 889
+          "total": 922
         }
       ],
       "earned": 0
@@ -818,7 +818,7 @@
         {
           "gw": 16,
           "points": 78,
-          "total": 866
+          "total": 914
         }
       ],
       "earned": 0
@@ -909,7 +909,7 @@
         {
           "gw": 16,
           "points": 105,
-          "total": 895
+          "total": 912
         }
       ],
       "earned": 0
@@ -1000,7 +1000,7 @@
         {
           "gw": 16,
           "points": 38,
-          "total": 827
+          "total": 844
         }
       ],
       "earned": 1.5
@@ -1091,7 +1091,7 @@
         {
           "gw": 16,
           "points": 51,
-          "total": 822
+          "total": 842
         }
       ],
       "earned": 0
@@ -1182,7 +1182,7 @@
         {
           "gw": 16,
           "points": 42,
-          "total": 815
+          "total": 836
         }
       ],
       "earned": 3.75
@@ -1273,7 +1273,7 @@
         {
           "gw": 16,
           "points": 69,
-          "total": 791
+          "total": 822
         }
       ],
       "earned": 0
