@@ -1,7 +1,7 @@
 {
   "league": "The Smithman Invitational",
   "season": "2026/27",
-  "updated": "2026-12-22T09:58:07.685092+00:00",
+  "updated": "2026-12-22T10:56:36.201207+00:00",
   "gameweek": 16,
   "players": [
     {
@@ -181,7 +181,7 @@
         {
           "gw": 16,
           "points": 83,
-          "total": 1002
+          "total": 1001
         }
       ],
       "earned": 7.0
@@ -272,7 +272,7 @@
         {
           "gw": 16,
           "points": 78,
-          "total": 999
+          "total": 998
         }
       ],
       "earned": 11.0
@@ -363,7 +363,7 @@
         {
           "gw": 16,
           "points": 95,
-          "total": 973
+          "total": 984
         }
       ],
       "earned": 3.0
@@ -454,7 +454,7 @@
         {
           "gw": 16,
           "points": 82,
-          "total": 972
+          "total": 974
         }
       ],
       "earned": 3.0
@@ -545,7 +545,7 @@
         {
           "gw": 16,
           "points": 76,
-          "total": 954
+          "total": 956
         }
       ],
       "earned": 2.25
@@ -636,7 +636,7 @@
         {
           "gw": 16,
           "points": 96,
-          "total": 946
+          "total": 950
         }
       ],
       "earned": 0
@@ -727,7 +727,7 @@
         {
           "gw": 16,
           "points": 82,
-          "total": 922
+          "total": 924
         }
       ],
       "earned": 0
@@ -818,7 +818,7 @@
         {
           "gw": 16,
           "points": 80,
-          "total": 914
+          "total": 916
         }
       ],
       "earned": 0
@@ -909,7 +909,7 @@
         {
           "gw": 16,
           "points": 107,
-          "total": 912
+          "total": 914
         }
       ],
       "earned": 0
@@ -919,8 +919,8 @@
       "manager": "David browne",
       "team": "silverlakes",
       "rank": 11,
-      "total": 849,
-      "event_total": 43,
+      "total": 851,
+      "event_total": 45,
       "history": [
         {
           "gw": 1,
@@ -999,8 +999,8 @@
         },
         {
           "gw": 16,
-          "points": 43,
-          "total": 844
+          "points": 45,
+          "total": 849
         }
       ],
       "earned": 1.5
@@ -1091,7 +1091,7 @@
         {
           "gw": 16,
           "points": 53,
-          "total": 842
+          "total": 844
         }
       ],
       "earned": 0
@@ -1182,7 +1182,7 @@
         {
           "gw": 16,
           "points": 44,
-          "total": 836
+          "total": 838
         }
       ],
       "earned": 3.75
@@ -1192,8 +1192,8 @@
       "manager": "Alex Leech",
       "team": "Sesko meal deal",
       "rank": 14,
-      "total": 824,
-      "event_total": 71,
+      "total": 831,
+      "event_total": 78,
       "history": [
         {
           "gw": 1,
@@ -1272,8 +1272,8 @@
         },
         {
           "gw": 16,
-          "points": 71,
-          "total": 822
+          "points": 78,
+          "total": 824
         }
       ],
       "earned": 0
