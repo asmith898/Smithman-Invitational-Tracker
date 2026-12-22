@@ -1,22 +1,17 @@
-# Smithman Invitational League HQ
+# Smithman Invitational V2
 
-Free static dashboard for FPL classic league **418812**.
+## Install
+1. Back up your existing GitHub repository first.
+2. Replace `index.html`, `style.css`, `app.js`, `update.py`, and `config.json` in your existing repository. Keep `.github/workflows/update.yml` or replace with this included version.
+3. In **Actions → Update FPL dashboard**, choose **Run workflow**. Wait for green success. This populates `data/dashboard.json` with real FPL data.
+4. Refresh your GitHub Pages site. The existing hourly schedule remains in place.
 
-## Publish (free)
-1. Create a **public** GitHub repository and upload the contents of this folder (including `.github/workflows/update.yml`).
-2. Under **Settings → Actions → General → Workflow permissions**, allow **Read and write permissions** if required for the workflow to commit data.
-3. Open **Actions → Update FPL dashboard → Run workflow**. This downloads public FPL data into `data/dashboard.json`.
-4. Under **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, and save.
-5. Your site appears at `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`. Scheduled updates run hourly (GitHub scheduling may be delayed).
-
-## Local preview
-Run `python update.py` (requires internet access), then `python -m http.server 8000` and open `http://localhost:8000`.
-
-## Prize rules and limitations
-- Configure amounts in `config.json`. The weekly £1.50 and monthly £4 are split equally for ties.
-- Weekly awards are counted only when FPL marks a gameweek finished and data checked.
-- **Monthly rule is an assumption:** gameweeks are grouped by calendar month of FPL deadline; monthly award is issued only once all gameweeks in that month are checked. Verify against the Excel workbook's custom month boundaries.
-- League winner and runner-up amounts are displayed as projections only. Cup, second-last, highest-week and highest-month special prizes are **not yet calculated**. These need rule verification before implementation.
-- Historic 2025/26 data is **not imported**; the records page currently covers current-season FPL history only.
-- FPL API is unofficial/undocumented, and may change or throttle requests. GitHub scheduled workflows may be delayed or disabled after inactivity. This is near-live scheduled data, not second-by-second match updates.
-- Data is public, including manager names and points. Don't publish private payment details.
+## Important rules
+- The monthly gameweek grouping in `config.json` is an editable interpretation of the original spreadsheet, not verified against official FPL monthly boundaries. Review it before paying prizes.
+- The cup winner cannot be inferred from classic league standings. Set `cup_winner_id` to the manager's FPL entry ID when known, or leave null.
+- Weekly/monthly tie amounts are divided equally. A manager can receive several prize categories.
+- Final season awards (1st, 2nd, second last, highest GW, highest month) are projections until the season ends.
+- The FPL data API is unofficial and can change. The live gameweek panel is refreshed hourly, not real-time streaming.
+- The position graph uses cumulative FPL gameweek totals from managers' current-season history. It assumes the same current league membership existed throughout the season. New entrants may make historical positions inaccurate.
+- The captain and played count are estimates based on publicly available picks and recorded minutes; automatic substitutions can change final outcomes.
+- No actual payment transactions are published. The prize tracker represents earned and projected awards, not paid balances.

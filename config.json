@@ -1,15 +1,1 @@
-{
-  "league_id": 418812,
-  "season": "2026/27",
-  "currency": "GBP",
-  "weekly_prize": 1.5,
-  "monthly_prize": 4,
-  "league_winner": 10,
-  "runner_up": 5,
-  "cup_winner": 10,
-  "second_last": 6,
-  "highest_week": 6,
-  "highest_month": 6,
-  "monthly_rule": "calendar_month_of_gameweek_deadline",
-  "notes": "Review monthly definition, cup and tie rules against original workbook before treating prizes as final."
-}
+{"league_id":418812,"season":"2026/27","prizes":{"weekly":1.5,"monthly":4,"first":10,"second":5,"cup":10,"second_last":6,"highest_gw":6,"highest_month":6},"months":{"August":[1,2],"September":[3,4,5],"October":[6,7,8,9],"November":[10,11,12],"December":[13,14,15,16,17,18],"January":[19,20,21,22,23],"February":[24,25,26,27],"March":[28,29,30],"April":[31,32,33],"May":[34,35,36,37,38]},"cup_winner_id":null}
